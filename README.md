@@ -2,7 +2,8 @@
 A web application built with Python, Scikit-Learn, and Streamlit that estimates the fair market price of a used car in the UK and tells you if a seller's asking price is a good deal.
 
 ## Why I Built This
-When looking at second-hand cars online, it is hard to tell if an asking price is fair for a specific year, mileage, and engine size. I built this project to practice taking a tabular machine learning problem all the way from raw data cleaning to a working web interface.
+Buying a second-hand car in the UK makes it hard to tell if a seller's price is actually fair for the car's age, mileage, and engine size. I built this app to give buyers a quick price estimate, a realistic market range, and an instant check on whether a listing is overpriced or a good deal.
+
 
 ## Data & Preprocessing
 - Combined 9 separate manufacturer CSV files (Audi, BMW, Ford, Hyundai, Mercedes, Skoda, Toyota, Vauxhall, VW) totaling ~99,000 listings.
